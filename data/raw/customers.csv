@@ -1,0 +1,22 @@
+customer_id,name,email,region,signup_date
+1,  Customer 1  ,customer1@example.com,South,2023-01-11
+2,  Customer 2  ,customer2@example.com,,2023-01-21
+3,  Customer 3  ,customer3@example.com,North,2023-01-31
+4,  Customer 4  ,customer4@example.com,South,2023-02-10
+5,  Customer 5  ,cust5invalid,,2023-02-20
+6,  Customer 6  ,customer6@example.com,North,2023-03-02
+7,  Customer 7  ,customer7@example.com,South,2023-03-12
+8,  Customer 8  ,customer8@example.com,,2023-03-22
+9,  Customer 9  ,customer9@example.com,North,2023-04-01
+10,  Customer 10  ,cust10invalid,South,2023-04-11
+11,  Customer 11  ,customer11@example.com,,2023-04-21
+12,  Customer 12  ,customer12@example.com,North,2023-05-01
+13,  Customer 13  ,customer13@example.com,South,2023-05-11
+14,  Customer 14  ,customer14@example.com,,2023-05-21
+15,  Customer 15  ,cust15invalid,North,2023-05-31
+16,  Customer 16  ,customer16@example.com,South,2023-06-10
+17,  Customer 17  ,customer17@example.com,,2023-06-20
+18,  Customer 18  ,customer18@example.com,North,2023-06-30
+19,  Customer 19  ,customer19@example.com,South,2023-07-10
+20,  Customer 20  ,cust20invalid,,2023-07-20
+1,Customer 1 Duplicate,customer1@example.com,North,2023-01-05
